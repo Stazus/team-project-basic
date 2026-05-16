@@ -1,5 +1,5 @@
 def hello_world():
-    print("Hello World")
+    print("Hello Git")
 
 
 hello_world()
